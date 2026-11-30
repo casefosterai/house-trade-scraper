@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "min_closed_for_leaderboard": 5,
   "totals": {
     "trade_records": 10351,
@@ -28286,8 +28286,8 @@
           "purchase_date": "2026-01-09",
           "purchase_disclosure_date": "2026-02-11",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": NaN,
-          "mtm_return_transaction_pct": NaN,
+          "mtm_return_disclosure_pct": -85.76,
+          "mtm_return_transaction_pct": -77.38,
           "priceable": true
         },
         {
@@ -28299,8 +28299,8 @@
           "purchase_date": "2026-03-13",
           "purchase_disclosure_date": "2026-04-06",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": NaN,
-          "mtm_return_transaction_pct": NaN,
+          "mtm_return_disclosure_pct": -88.22,
+          "mtm_return_transaction_pct": -87.1,
           "priceable": true
         },
         {
@@ -45756,8 +45756,8 @@
           "purchase_date": "2026-05-07",
           "purchase_disclosure_date": "2026-06-02",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": NaN,
-          "mtm_return_transaction_pct": NaN,
+          "mtm_return_disclosure_pct": -95.05,
+          "mtm_return_transaction_pct": -93.51,
           "priceable": true
         },
         {
