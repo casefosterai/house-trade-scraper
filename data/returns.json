@@ -2,10 +2,10 @@
   "generated_at": "2026-12-03",
   "min_closed_for_leaderboard": 5,
   "totals": {
-    "trade_records": 10421,
+    "trade_records": 10422,
     "closed_positions": 2058,
     "open_positions": 2644,
-    "unmatched_sales": 2468,
+    "unmatched_sales": 2469,
     "skipped": {
       "professionally_managed": 396,
       "options_not_supported": 50,
@@ -16921,7 +16921,7 @@
       "open_position_count": 3,
       "open_priceable_count": 3,
       "open_total_cost_basis_usd": 48502.0,
-      "unmatched_sale_count": 3,
+      "unmatched_sale_count": 4,
       "untracked_tickers": [],
       "excluded_by_reason": {},
       "closed_positions": [],
@@ -16967,6 +16967,16 @@
         }
       ],
       "unmatched_sales": [
+        {
+          "ticker": "KO",
+          "asset_description": "Coca-Cola Company (KO) [ST]",
+          "owner": "",
+          "subholding_of": "Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust",
+          "sale_trade_id": "20035601-0",
+          "sale_date": "2026-11-23",
+          "sale_disclosure_date": "2026-11-30",
+          "proceeds_usd": 32500.5
+        },
         {
           "ticker": "SOLS",
           "asset_description": "Solstice Advanced Materials Inc. - Common Stock (SOLS) [ST]",
