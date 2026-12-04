@@ -2,12 +2,12 @@
   "generated_at": "2026-12-04",
   "min_closed_for_leaderboard": 5,
   "totals": {
-    "trade_records": 10422,
+    "trade_records": 10441,
     "closed_positions": 2058,
     "open_positions": 2644,
     "unmatched_sales": 2469,
     "skipped": {
-      "professionally_managed": 396,
+      "professionally_managed": 410,
       "options_not_supported": 50,
       "options_misclassified_as_stock": 1
     },
@@ -34293,7 +34293,7 @@
       "unmatched_sale_count": 5,
       "untracked_tickers": [],
       "excluded_by_reason": {
-        "professionally_managed": 115
+        "professionally_managed": 124
       },
       "closed_positions": [],
       "open_positions": [
@@ -88154,7 +88154,7 @@
         "IBIT"
       ],
       "excluded_by_reason": {
-        "professionally_managed": 215
+        "professionally_managed": 220
       },
       "closed_positions": [],
       "open_positions": [
