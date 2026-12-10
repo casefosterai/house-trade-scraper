@@ -502,5 +502,41 @@
   "20036848": {
     "reason": "download error: 404 Client Error: Not Found for url: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf",
     "last_attempted_at": "2026-11-25T03:59:15"
+  },
+  "9116425": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:06"
+  },
+  "9116421": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:07"
+  },
+  "9116422": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:07"
+  },
+  "9116423": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:07"
+  },
+  "9116426": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:08"
+  },
+  "9116427": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:08"
+  },
+  "9116428": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:08"
+  },
+  "9116429": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:09"
+  },
+  "9116430": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-10T01:23:09"
   }
 }
