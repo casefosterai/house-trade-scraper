@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "min_closed_for_leaderboard": 5,
   "totals": {
     "trade_records": 10478,
@@ -22899,8 +22899,8 @@
           "purchase_date": "2026-06-09",
           "purchase_disclosure_date": "2026-07-02",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -18.75,
-          "mtm_return_transaction_pct": -10.3,
+          "mtm_return_disclosure_pct": -17.57,
+          "mtm_return_transaction_pct": -9.01,
           "priceable": true
         },
         {
@@ -23978,8 +23978,8 @@
           "purchase_date": "2026-09-18",
           "purchase_disclosure_date": "2026-10-09",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -14.24,
-          "mtm_return_transaction_pct": -11.22,
+          "mtm_return_disclosure_pct": -13.34,
+          "mtm_return_transaction_pct": -10.29,
           "priceable": true
         },
         {
@@ -27618,8 +27618,8 @@
           "purchase_date": "2025-10-21",
           "purchase_disclosure_date": "2025-11-12",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -55.94,
-          "mtm_return_transaction_pct": -57.47,
+          "mtm_return_disclosure_pct": -58.04,
+          "mtm_return_transaction_pct": -59.5,
           "priceable": true
         },
         {
@@ -27631,8 +27631,8 @@
           "purchase_date": "2025-11-19",
           "purchase_disclosure_date": "2025-12-12",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -53.22,
-          "mtm_return_transaction_pct": -52.59,
+          "mtm_return_disclosure_pct": -55.45,
+          "mtm_return_transaction_pct": -54.85,
           "priceable": true
         },
         {
@@ -27644,8 +27644,8 @@
           "purchase_date": "2026-02-03",
           "purchase_disclosure_date": "2026-02-11",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -52.59,
-          "mtm_return_transaction_pct": -57.09,
+          "mtm_return_disclosure_pct": -54.85,
+          "mtm_return_transaction_pct": -59.14,
           "priceable": true
         },
         {
@@ -28177,8 +28177,8 @@
           "purchase_date": "2025-10-21",
           "purchase_disclosure_date": "2025-11-12",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -47.96,
-          "mtm_return_transaction_pct": -49.52,
+          "mtm_return_disclosure_pct": -47.52,
+          "mtm_return_transaction_pct": -49.1,
           "priceable": true
         },
         {
@@ -28190,8 +28190,8 @@
           "purchase_date": "2025-11-19",
           "purchase_disclosure_date": "2025-12-12",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -48.19,
-          "mtm_return_transaction_pct": -45.41,
+          "mtm_return_disclosure_pct": -47.75,
+          "mtm_return_transaction_pct": -44.95,
           "priceable": true
         },
         {
@@ -28203,8 +28203,8 @@
           "purchase_date": "2026-02-03",
           "purchase_disclosure_date": "2026-02-11",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -47.65,
-          "mtm_return_transaction_pct": -43.9,
+          "mtm_return_disclosure_pct": -47.21,
+          "mtm_return_transaction_pct": -43.43,
           "priceable": true
         },
         {
@@ -30946,8 +30946,8 @@
           "purchase_date": "2025-07-03",
           "purchase_disclosure_date": "2025-08-13",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": 12.29,
-          "mtm_return_transaction_pct": 22.22,
+          "mtm_return_disclosure_pct": 12.48,
+          "mtm_return_transaction_pct": 22.42,
           "priceable": true
         },
         {
@@ -30959,8 +30959,8 @@
           "purchase_date": "2025-10-21",
           "purchase_disclosure_date": "2025-11-12",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": 8.73,
-          "mtm_return_transaction_pct": 11.3,
+          "mtm_return_disclosure_pct": 8.91,
+          "mtm_return_transaction_pct": 11.48,
           "priceable": true
         },
         {
@@ -30972,8 +30972,8 @@
           "purchase_date": "2025-11-19",
           "purchase_disclosure_date": "2025-12-12",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -6.46,
-          "mtm_return_transaction_pct": 5.6,
+          "mtm_return_disclosure_pct": -6.3,
+          "mtm_return_transaction_pct": 5.77,
           "priceable": true
         },
         {
@@ -30985,8 +30985,8 @@
           "purchase_date": "2025-11-10",
           "purchase_disclosure_date": "2025-12-12",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": 26.82,
-          "mtm_return_transaction_pct": 18.27,
+          "mtm_return_disclosure_pct": 27.61,
+          "mtm_return_transaction_pct": 19.0,
           "priceable": true
         },
         {
@@ -46022,8 +46022,8 @@
           "purchase_date": "2026-04-13",
           "purchase_disclosure_date": "2026-05-05",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -32.26,
-          "mtm_return_transaction_pct": -4.43,
+          "mtm_return_disclosure_pct": -32.23,
+          "mtm_return_transaction_pct": -4.4,
           "priceable": true
         },
         {
@@ -46841,8 +46841,8 @@
           "purchase_date": "2025-02-10",
           "purchase_disclosure_date": "2025-03-05",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": 21.59,
-          "mtm_return_transaction_pct": -8.35,
+          "mtm_return_disclosure_pct": 21.07,
+          "mtm_return_transaction_pct": -8.75,
           "priceable": true
         },
         {
@@ -46880,8 +46880,8 @@
           "purchase_date": "2025-01-16",
           "purchase_disclosure_date": "2025-02-06",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -14.62,
-          "mtm_return_transaction_pct": -32.73,
+          "mtm_return_disclosure_pct": -14.36,
+          "mtm_return_transaction_pct": -32.53,
           "priceable": true
         },
         {
@@ -92093,8 +92093,8 @@
           "purchase_date": "2026-05-07",
           "purchase_disclosure_date": "2026-05-08",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": 9.11,
-          "mtm_return_transaction_pct": 8.21,
+          "mtm_return_disclosure_pct": 9.17,
+          "mtm_return_transaction_pct": 8.27,
           "priceable": true
         },
         {
@@ -96116,8 +96116,8 @@
           "purchase_date": "2024-10-29",
           "purchase_disclosure_date": "2025-09-11",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": -6.77,
-          "mtm_return_transaction_pct": -27.97,
+          "mtm_return_disclosure_pct": -6.63,
+          "mtm_return_transaction_pct": -27.87,
           "priceable": true
         },
         {
