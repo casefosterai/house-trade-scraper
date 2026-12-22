@@ -542,5 +542,25 @@
   "9116437": {
     "reason": "parse failed: No tables extracted (likely scanned PDF)",
     "last_attempted_at": "2026-12-12T04:03:19"
+  },
+  "9116452": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-22T02:35:02"
+  },
+  "9116446": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-22T02:35:02"
+  },
+  "9116447": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-22T02:35:03"
+  },
+  "9116448": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-22T02:35:03"
+  },
+  "9116449": {
+    "reason": "parse failed: No tables extracted (likely scanned PDF)",
+    "last_attempted_at": "2026-12-22T02:35:03"
   }
 }
