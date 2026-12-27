@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "min_closed_for_leaderboard": 5,
   "totals": {
     "trade_records": 13123,
@@ -5823,15 +5823,14 @@
       "closed_trade_count": 87,
       "closed_priceable_count": 86,
       "closed_total_cost_basis_usd": 704542.0,
-      "open_mtm_return_disclosure_pct": 51.36,
+      "open_mtm_return_disclosure_pct": 48.78,
       "open_position_count": 16,
-      "open_priceable_count": 14,
-      "open_total_cost_basis_usd": 137006.0,
+      "open_priceable_count": 15,
+      "open_total_cost_basis_usd": 145006.0,
       "unmatched_sale_count": 12,
       "untracked_tickers": [
         "NVDA",
-        "SAP",
-        "SONY"
+        "SAP"
       ],
       "excluded_by_reason": {},
       "closed_positions": [
@@ -7325,9 +7324,9 @@
           "purchase_date": "2025-03-24",
           "purchase_disclosure_date": "2025-03-31",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": null,
-          "mtm_return_transaction_pct": null,
-          "priceable": false
+          "mtm_return_disclosure_pct": 4.61,
+          "mtm_return_transaction_pct": 5.4,
+          "priceable": true
         },
         {
           "ticker": "ASML",
@@ -116893,14 +116892,12 @@
       "closed_trade_count": 0,
       "closed_priceable_count": 0,
       "closed_total_cost_basis_usd": 0,
-      "open_mtm_return_disclosure_pct": -7.98,
+      "open_mtm_return_disclosure_pct": 2.09,
       "open_position_count": 2,
-      "open_priceable_count": 1,
-      "open_total_cost_basis_usd": 8000.0,
+      "open_priceable_count": 2,
+      "open_total_cost_basis_usd": 16001.0,
       "unmatched_sale_count": 7,
-      "untracked_tickers": [
-        "SONY"
-      ],
+      "untracked_tickers": [],
       "excluded_by_reason": {},
       "closed_positions": [],
       "open_positions": [
@@ -116926,9 +116923,9 @@
           "purchase_date": "2026-12-26",
           "purchase_disclosure_date": "2026-01-21",
           "cost_basis_usd": 8000.5,
-          "mtm_return_disclosure_pct": null,
+          "mtm_return_disclosure_pct": 12.16,
           "mtm_return_transaction_pct": null,
-          "priceable": false
+          "priceable": true
         }
       ],
       "unmatched_sales": [
