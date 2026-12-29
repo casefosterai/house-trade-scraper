@@ -2,9 +2,9 @@
   "generated_at": "2026-12-29",
   "min_closed_for_leaderboard": 5,
   "totals": {
-    "trade_records": 13123,
+    "trade_records": 13126,
     "closed_positions": 2714,
-    "open_positions": 3819,
+    "open_positions": 3820,
     "unmatched_sales": 2684,
     "skipped": {
       "professionally_managed": 410,
@@ -14297,13 +14297,30 @@
       "closed_priceable_count": 58,
       "closed_total_cost_basis_usd": 481027.0,
       "open_mtm_return_disclosure_pct": NaN,
-      "open_position_count": 97,
-      "open_priceable_count": 97,
-      "open_total_cost_basis_usd": 776048.0,
+      "open_position_count": 98,
+      "open_priceable_count": 98,
+      "open_total_cost_basis_usd": 784049.0,
       "unmatched_sale_count": 63,
       "untracked_tickers": [],
       "excluded_by_reason": {},
       "closed_positions": [
+        {
+          "ticker": "MPC",
+          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+          "owner": "",
+          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
+          "purchase_trade_id": "20030782-10",
+          "sale_trade_id": "20034138-16",
+          "purchase_date": "2025-08-14",
+          "purchase_disclosure_date": "2025-08-19",
+          "sale_date": "2026-02-26",
+          "sale_disclosure_date": "2026-03-05",
+          "cost_basis_usd": 8000.5,
+          "closed_via": "sale",
+          "return_disclosure_pct": 34.31,
+          "return_transaction_pct": 25.82,
+          "priceable": true
+        },
         {
           "ticker": "JPM",
           "asset_description": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
@@ -14849,23 +14866,6 @@
           "priceable": true
         },
         {
-          "ticker": "MPC",
-          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
-          "owner": "",
-          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
-          "purchase_trade_id": "20030782-10",
-          "sale_trade_id": "20034138-16",
-          "purchase_date": "2025-08-14",
-          "purchase_disclosure_date": "2025-08-19",
-          "sale_date": "2026-02-26",
-          "sale_disclosure_date": "2026-03-05",
-          "cost_basis_usd": 8000.5,
-          "closed_via": "sale",
-          "return_disclosure_pct": 34.31,
-          "return_transaction_pct": 25.82,
-          "priceable": true
-        },
-        {
           "ticker": "VRTX",
           "asset_description": "Vertex Pharmaceuticals Incorporated - Common Stock (VRTX) [ST]",
           "owner": "",
@@ -15292,6 +15292,19 @@
         }
       ],
       "open_positions": [
+        {
+          "ticker": "MPC",
+          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+          "owner": "",
+          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
+          "purchase_trade_id": "20038113-0",
+          "purchase_date": "2026-12-21",
+          "purchase_disclosure_date": "2026-12-24",
+          "cost_basis_usd": 8000.5,
+          "mtm_return_disclosure_pct": NaN,
+          "mtm_return_transaction_pct": 1.55,
+          "priceable": true
+        },
         {
           "ticker": "JPM",
           "asset_description": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
@@ -16556,6 +16569,56 @@
       ],
       "unmatched_sales": [
         {
+          "ticker": "MPC",
+          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+          "owner": "",
+          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
+          "sale_trade_id": "20030782-9",
+          "sale_date": "2025-07-18",
+          "sale_disclosure_date": "2025-07-31",
+          "proceeds_usd": 8000.5
+        },
+        {
+          "ticker": "MPC",
+          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+          "owner": "",
+          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
+          "sale_trade_id": "20034207-7",
+          "sale_date": "2026-03-11",
+          "sale_disclosure_date": "2026-03-19",
+          "proceeds_usd": 8000.5
+        },
+        {
+          "ticker": "MPC",
+          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+          "owner": "",
+          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
+          "sale_trade_id": "20035146-7",
+          "sale_date": "2026-07-24",
+          "sale_disclosure_date": "2026-08-06",
+          "proceeds_usd": 8000.5
+        },
+        {
+          "ticker": "MPC",
+          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+          "owner": "",
+          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
+          "sale_trade_id": "20035549-4",
+          "sale_date": "2026-09-22",
+          "sale_disclosure_date": "2026-10-01",
+          "proceeds_usd": 8000.5
+        },
+        {
+          "ticker": "MPC",
+          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
+          "owner": "",
+          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
+          "sale_trade_id": "20035727-3",
+          "sale_date": "2026-10-15",
+          "sale_disclosure_date": "2026-10-29",
+          "proceeds_usd": 8000.5
+        },
+        {
           "ticker": "JPM",
           "asset_description": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
           "owner": "",
@@ -16813,56 +16876,6 @@
           "sale_trade_id": "20033916-24",
           "sale_date": "2026-01-16",
           "sale_disclosure_date": "2026-01-30",
-          "proceeds_usd": 8000.5
-        },
-        {
-          "ticker": "MPC",
-          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
-          "owner": "",
-          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
-          "sale_trade_id": "20030782-9",
-          "sale_date": "2025-07-18",
-          "sale_disclosure_date": "2025-07-31",
-          "proceeds_usd": 8000.5
-        },
-        {
-          "ticker": "MPC",
-          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
-          "owner": "",
-          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
-          "sale_trade_id": "20034207-7",
-          "sale_date": "2026-03-11",
-          "sale_disclosure_date": "2026-03-19",
-          "proceeds_usd": 8000.5
-        },
-        {
-          "ticker": "MPC",
-          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
-          "owner": "",
-          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
-          "sale_trade_id": "20035146-7",
-          "sale_date": "2026-07-24",
-          "sale_disclosure_date": "2026-08-06",
-          "proceeds_usd": 8000.5
-        },
-        {
-          "ticker": "MPC",
-          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
-          "owner": "",
-          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
-          "sale_trade_id": "20035549-4",
-          "sale_date": "2026-09-22",
-          "sale_disclosure_date": "2026-10-01",
-          "proceeds_usd": 8000.5
-        },
-        {
-          "ticker": "MPC",
-          "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) [ST]",
-          "owner": "",
-          "subholding_of": "David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
-          "sale_trade_id": "20035727-3",
-          "sale_date": "2026-10-15",
-          "sale_disclosure_date": "2026-10-29",
           "proceeds_usd": 8000.5
         },
         {
